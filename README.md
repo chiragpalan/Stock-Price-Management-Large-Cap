@@ -1,164 +1,164 @@
 # Stock-Price-Management---Large-Cap
 
-Last updated: 2026-12-18 12:44:48 IST
+Last updated: 2026-12-21 06:59:47 IST
 
 ## RELIANCE_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>1256.5999755859375</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>1256.5</td><td>13374</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>1256.0</td><td>37639</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>1256.5999755859375</td><td>68874</td></tr>
 </table>
 
 ## HDFCBANK_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>878.7000122070312</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>878.0</td><td>53970</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>881.5</td><td>49968</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>881.9500122070312</td><td>84449</td></tr>
 </table>
 
 ## ICICIBANK_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>1650.5999755859375</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>1650.300048828125</td><td>5514</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>1642.5</td><td>160048</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>1646.4000244140625</td><td>29997</td></tr>
 </table>
 
 ## INFY_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>1106.5999755859375</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>1105.5999755859375</td><td>6772</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>1106.9000244140625</td><td>49991</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>1106.199951171875</td><td>62112</td></tr>
 </table>
 
 ## TCS_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>2510.800048828125</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>2510.800048828125</td><td>2884</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>2511.0</td><td>24049</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>2512.5</td><td>13560</td></tr>
 </table>
 
 ## ITC_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>301.75</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>302.0</td><td>8070</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>305.6499938964844</td><td>355891</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>305.5</td><td>253136</td></tr>
 </table>
 
 ## HINDUNILVR_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>2150.60009765625</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>2150.60009765625</td><td>2427</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>2173.0</td><td>4513</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>2172.10009765625</td><td>5171</td></tr>
 </table>
 
 ## SBIN_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>1098.199951171875</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>1098.0</td><td>12437</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>1107.4000244140625</td><td>30495</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>1107.4000244140625</td><td>59397</td></tr>
 </table>
 
 ## BHARTIARTL_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>1991.199951171875</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>1991.300048828125</td><td>10881</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>2017.5999755859375</td><td>14132</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>2017.800048828125</td><td>51504</td></tr>
 </table>
 
 ## KOTAKBANK_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>523.5</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>522.9500122070312</td><td>15470</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>523.9500122070312</td><td>192892</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>524.0</td><td>74369</td></tr>
 </table>
 
 ## LT_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>4342.0</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>4342.0</td><td>1275</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>4344.0</td><td>5353</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>4345.7998046875</td><td>21691</td></tr>
 </table>
 
 ## AXISBANK_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>1420.699951171875</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>1421.0</td><td>14282</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>1412.300048828125</td><td>18097</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>1412.0999755859375</td><td>26599</td></tr>
 </table>
 
 ## BAJFINANCE_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>1085.0</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>1084.199951171875</td><td>4855</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>1087.0</td><td>42278</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>1086.9000244140625</td><td>68097</td></tr>
 </table>
 
 ## ASIANPAINT_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>2546.699951171875</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>2546.699951171875</td><td>1423</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>2554.89990234375</td><td>16810</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>2556.300048828125</td><td>6839</td></tr>
 </table>
 
 ## MARUTI_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>13519.0</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>13523.0</td><td>143</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>13577.0</td><td>752</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>13578.0</td><td>2333</td></tr>
 </table>
 
 ## SUNPHARMA_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>2164.0</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>2163.199951171875</td><td>5710</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>2160.5</td><td>5185</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>2163.89990234375</td><td>21214</td></tr>
 </table>
 
 ## WIPRO_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>187.35000610351562</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>187.41000366210938</td><td>10696</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>188.6199951171875</td><td>43656</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>188.72999572753906</td><td>60506</td></tr>
 </table>
 
 ## POWERGRID_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>267.20001220703125</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>267.1000061035156</td><td>1004</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>267.25</td><td>17927</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>267.95001220703125</td><td>66017</td></tr>
 </table>
 
 ## NTPC_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>320.5</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>320.3500061035156</td><td>50386</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>319.8999938964844</td><td>30691</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>320.0</td><td>20277</td></tr>
 </table>
 
 ## ONGC_NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
-  <tr><td>2026-12-18 12:44:00</td><td>217.0399932861328</td><td>0</td></tr>
-  <tr><td>2026-12-18 12:43:00</td><td>216.94000244140625</td><td>5331</td></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>218.44000244140625</td><td>66873</td></tr>
+  <tr><td>2026-12-18 15:28:00</td><td>218.3000030517578</td><td>66900</td></tr>
 </table>
 
