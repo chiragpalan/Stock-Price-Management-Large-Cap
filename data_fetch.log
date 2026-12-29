@@ -19948,3 +19948,45 @@
 2026-12-29 04:21:10,885 - INFO - [ONGC_NS] Inserted 37 rows (duplicates ignored)
 2026-12-29 04:21:10,885 - INFO - Inserted 37 rows for ONGC.NS
 2026-12-29 04:21:10,895 - INFO - Cycle complete. README updated.
+2026-12-29 12:54:09,613 - INFO - Starting data fetch cycle...
+2026-12-29 12:54:10,657 - INFO - [RELIANCE_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:10,658 - INFO - Inserted 375 rows for RELIANCE.NS
+2026-12-29 12:54:10,903 - INFO - [HDFCBANK_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:10,903 - INFO - Inserted 375 rows for HDFCBANK.NS
+2026-12-29 12:54:11,128 - INFO - [ICICIBANK_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:11,128 - INFO - Inserted 375 rows for ICICIBANK.NS
+2026-12-29 12:54:11,367 - INFO - [INFY_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:11,367 - INFO - Inserted 375 rows for INFY.NS
+2026-12-29 12:54:11,645 - INFO - [TCS_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:11,645 - INFO - Inserted 375 rows for TCS.NS
+2026-12-29 12:54:11,888 - INFO - [ITC_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:11,888 - INFO - Inserted 375 rows for ITC.NS
+2026-12-29 12:54:12,103 - INFO - [HINDUNILVR_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:12,103 - INFO - Inserted 375 rows for HINDUNILVR.NS
+2026-12-29 12:54:12,287 - INFO - [SBIN_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:12,287 - INFO - Inserted 375 rows for SBIN.NS
+2026-12-29 12:54:12,611 - INFO - [BHARTIARTL_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:12,611 - INFO - Inserted 375 rows for BHARTIARTL.NS
+2026-12-29 12:54:12,846 - INFO - [KOTAKBANK_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:12,846 - INFO - Inserted 375 rows for KOTAKBANK.NS
+2026-12-29 12:54:13,042 - INFO - [LT_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:13,043 - INFO - Inserted 375 rows for LT.NS
+2026-12-29 12:54:13,307 - INFO - [AXISBANK_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:13,307 - INFO - Inserted 375 rows for AXISBANK.NS
+2026-12-29 12:54:13,540 - INFO - [BAJFINANCE_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:13,540 - INFO - Inserted 375 rows for BAJFINANCE.NS
+2026-12-29 12:54:13,728 - INFO - [ASIANPAINT_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:13,728 - INFO - Inserted 375 rows for ASIANPAINT.NS
+2026-12-29 12:54:13,955 - INFO - [MARUTI_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:13,955 - INFO - Inserted 375 rows for MARUTI.NS
+2026-12-29 12:54:14,163 - INFO - [SUNPHARMA_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:14,163 - INFO - Inserted 375 rows for SUNPHARMA.NS
+2026-12-29 12:54:14,526 - INFO - [WIPRO_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:14,526 - INFO - Inserted 375 rows for WIPRO.NS
+2026-12-29 12:54:14,844 - INFO - [POWERGRID_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:14,844 - INFO - Inserted 375 rows for POWERGRID.NS
+2026-12-29 12:54:15,134 - INFO - [NTPC_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:15,134 - INFO - Inserted 375 rows for NTPC.NS
+2026-12-29 12:54:15,512 - INFO - [ONGC_NS] Inserted 375 rows (duplicates ignored)
+2026-12-29 12:54:15,512 - INFO - Inserted 375 rows for ONGC.NS
+2026-12-29 12:54:15,523 - INFO - Cycle complete. README updated.
